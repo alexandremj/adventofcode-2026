@@ -5,7 +5,7 @@ My implementations for the [Advent of Code](https://adventofcode.com) on 2026.
 ## Progress
 |date|rust|javascript|python|
 |-|-|-|-|
-|12-01|x|||
+|12-01|⭐⭐|||
 |12-02||||
 |12-03||||
 |12-04||||
